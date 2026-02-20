@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+*{
+  font-family: "Outfit", sans-serif;
+}
+
+@layer base {
+  button {
+    @apply cursor-pointer;
+  }
+  input:not([type="checkbox"]){
+    @apply outline-none focus:ring border border-gray-300 focus:ring-blue-500 focus:border-blue-500 rounded-lg;
+  }
+  textarea {
+    @apply outline-none focus:ring border border-gray-300 focus:ring-blue-500 focus:border-blue-500 rounded-lg resize-none;
+  }
+}
+
+@theme {
+  --color-royal-flux-100: #F3F0FF;
+  --color-royal-flux-200: #E4DDFF;
+  --color-royal-flux-300: #C9BBFF;
+  --color-royal-flux-400: #A78BFA;
+  --color-royal-flux-500: #5022F5; /* Primary Brand */
+  --color-royal-flux-600: #4520D9;
+  --color-royal-flux-700: #3819B8;
+  --color-royal-flux-800: #2C1494;
+  --color-royal-flux-900: #1F0F66;
+}
